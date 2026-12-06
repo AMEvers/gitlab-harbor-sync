@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
   "harborapi==0.26.2",
-  "python-gitlab==8.6.0",
+  "python-gitlab==9.0.0",
   "PyYAML>=6.0,<7",
 ]
 
